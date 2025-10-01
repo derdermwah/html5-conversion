@@ -1,0 +1,65 @@
+body {
+    width: 75%;
+    margin: auto;
+    background-color: #f4ffe2;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+header {
+    background-color: pink;
+    text-align: center;
+    color: #630010;
+    font-size: larger; /*make the header bigger for emphasis*/
+    padding: 5px 0px;
+    border: 3px solid #630010;
+    border-radius: 25px 25px 0px 0px; /*rounds top corners only*/
+}
+nav {
+    background-color: #ffdae0;
+    border: 3px solid #630010;
+    border-top: 0px; /*border between header and nav won't double-dip*/
+    text-align: center;
+    font-size: large;
+    padding: 2px;
+    a {
+        padding: 0px 30px; /*space between navbar elements*/
+    }
+}
+article {
+    font-size: large;
+    width: 80%;
+    float: right;
+    #dancin { /*styling for the chiikawa dancing lalala*/
+        float: right;
+        height: 300px;
+        border-radius: 25px;
+        border: 2px solid #630010;
+        margin: 5px;
+    }
+}
+aside {
+    clear: right;
+    float: left;
+    width: 18%;
+    border: 2px solid #630010;
+    border-radius: 25px;
+    padding: 5px;
+    position: relative; /*positioned to align with the top of the page*/
+    bottom: 425px;
+    right: 5px;
+    background-color: #ffdae0;
+    text-align: center;
+    h3 {
+        color: #630010;
+        font-size: 150%;
+    }
+}
+footer {
+    clear: left;
+    float: left;
+    width: 100%;
+    background-color: pink;
+    border: 3px solid #630010;
+    border-radius: 0px 0px 25px 25px;
+    font-size: large;
+    text-align: center;
+}
